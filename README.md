@@ -1,54 +1,40 @@
-# 👋 Hi, I'm Checo
+<img width="100%" alt="Checo — rail lines and a flight path" src="./assets/rail.svg">
 
-I research security issues, contribute fixes to open-source projects, and build tools for the systems I use. My work sits at the intersection of **cybersecurity, AI, and cloud computing**; outside of it, I love **房东的猫**, trains, and aviation.
+I work on **security, AI and cloud infrastructure**. I write about bugs, send patches upstream and build tools I use.
 
-[Read my security research](https://blog.checo.cc/en/posts/Security/1) · [Explore merged PRs](https://github.com/pulls?q=is%3Apr+author%3Asergioperezcheco+is%3Amerged) · [Visit my blog](https://blog.checo.cc)
+[Blog](https://blog.checo.cc)　 [Docs](https://docs.checo.cc)　 [Home](https://home.checo.cc)　 [Telegram](https://t.me/iiiiiikun)
 
----
+### Security research
 
-### 🔐 Security research
+**[CVE-2026-78847](https://www.cve.org/CVERecord?id=CVE-2026-78847)**　`gray-matter`
 
-**[CVE-2026-78847](https://www.cve.org/CVERecord?id=CVE-2026-78847)** · Code execution in `gray-matter`'s JavaScript front matter. I independently reproduced the issue, verified mitigations, and requested a CVE for the library. An [earlier upstream PR](https://github.com/jonschlinkert/gray-matter/pull/182) had already documented it; finder credit on the published record is pending. [Investigation →](https://blog.checo.cc/en/posts/Security/1)
+[How JavaScript front matter can run code](https://blog.checo.cc/en/posts/Security/1). I independently reproduced the issue, tested mitigations and requested the CVE.
 
-### 🤝 Open-source contributions
+<details>
+<summary>Prior work and attribution</summary>
 
-Selected fixes **merged upstream**, with the PRs behind them:
+An [earlier upstream PR](https://github.com/jonschlinkert/gray-matter/pull/182) documented the issue. Finder credit on the published record is pending.
 
-| Project | Merged fix |
-| :--- | :--- |
-| [Keycloak](https://github.com/keycloak/keycloak/pull/51217) | Fixed a Base64URL padding crash. |
-| [Dify](https://github.com/langgenius/dify/pull/38280) | Replaced `db.paginate` with SQLAlchemy pagination. |
-| [LocalSend](https://github.com/localsend/localsend/pull/3212) | Corrected WebRTC failure handling. |
-| [browser-use](https://github.com/browser-use/browser-use/pull/5264) | Restored remote-download callbacks. |
-| [Composio](https://github.com/ComposioHQ/composio/pull/3890) | Fixed a trigger shutdown deadlock. |
-| [yuque-dl](https://github.com/gxr404/yuque-dl/pull/102) | Added a download-all-books command. |
+</details>
 
-[All merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Asergioperezcheco+is%3Amerged)
+### <img src="./assets/stop.svg" width="26" align="middle" alt=""> Merged pull requests
 
-### 🛠️ Selected projects
+<a href="https://github.com/n8n-io/n8n/pull/35486"><img src="./assets/pr-n8n.svg" width="418" align="middle" alt="n8n #35486: Fixed how the GitLab trigger detects a missing webhook after a 404 response."></a> <a href="https://github.com/langgenius/dify/pull/38280"><img src="./assets/pr-dify.svg" width="418" align="middle" alt="Dify #38280: Replaced db.paginate with SQLAlchemy queries that use limit and offset."></a> <a href="https://github.com/browser-use/browser-use/pull/5264"><img src="./assets/pr-browser-use.svg" width="418" align="middle" alt="browser-use #5264: Remote downloads now fire the same completion callbacks as local downloads."></a> <a href="https://github.com/localsend/localsend/pull/3212"><img src="./assets/pr-localsend.svg" width="418" align="middle" alt="LocalSend #3212: WebRTC now reports an error when it can’t publish the selected files."></a> <a href="https://github.com/docling-project/docling/pull/4467"><img src="./assets/pr-docling.svg" width="418" align="middle" alt="Docling #4467: CSV detection skips leading blank lines to detect delimiters from the header."></a> <a href="https://github.com/keycloak/keycloak/pull/51217"><img src="./assets/pr-keycloak.svg" width="418" align="middle" alt="Keycloak #51217: Fixed a crash when Base64URL input contained only padding characters."></a> <a href="https://github.com/ComposioHQ/composio/pull/3890"><img src="./assets/pr-composio.svg" width="418" align="middle" alt="Composio #3890: Fixed a deadlock in trigger callbacks and a connection leak on subscription timeout."></a> <a href="https://github.com/gxr404/yuque-dl/pull/102"><img src="./assets/pr-yuque-dl.svg" width="418" align="middle" alt="yuque-dl #102: Added yuque-dl all to download every knowledge base without listing each URL."></a>
 
-- **[CodexQuota](https://github.com/sergioperezcheco/CodexQuota)** · macOS menu-bar monitor for AI coding subscriptions
-- **[DeDeBayer](https://github.com/sergioperezcheco/DeDeBayer)** · interactive demosaicing visualizer · [Live demo →](https://dedebayer.pages.dev)
-- **[llm-from-scratch](https://github.com/sergioperezcheco/llm-from-scratch)** · a tiny GPT trained with MLX on Apple Silicon
-- **[PR Dashboard](https://github.com/sergioperezcheco/pr-dashboard)** · tracking open-source contributions · [Live dashboard →](https://home.checo.cc/pr-dashboard/)
+[All merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Asergioperezcheco+is%3Amerged)
 
-### What I'm into
+### <img src="./assets/stop.svg" width="26" align="middle" alt=""> Selected projects
 
-**Work**<br>
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-C81E3A?style=for-the-badge&logo=owasp&logoColor=white) ![AI and ML](https://img.shields.io/badge/AI%20%26%20ML-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white) ![Cloud computing](https://img.shields.io/badge/CLOUD%20COMPUTING-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white) ![Open source](https://img.shields.io/badge/OPEN%20SOURCE-16856B?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+<a href="https://github.com/sergioperezcheco/CodexQuota"><img src="./assets/project-0.svg" width="418" align="middle" alt="CodexQuota: AI usage in the macOS menu bar"></a> <a href="https://github.com/sergioperezcheco/DeDeBayer"><img src="./assets/project-1.svg" width="418" align="middle" alt="DeDeBayer: Explore how sensors capture color"></a> <a href="https://github.com/sergioperezcheco/llm-from-scratch"><img src="./assets/project-2.svg" width="418" align="middle" alt="llm-from-scratch: Training a tiny GPT with MLX"></a> <a href="https://github.com/sergioperezcheco/pr-dashboard"><img src="./assets/project-3.svg" width="418" align="middle" alt="PR Dashboard: Track open-source contributions"></a>
 
-**Tools**<br>
-![Python](https://img.shields.io/badge/PYTHON-3670A0?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Kubernetes](https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![MLX](https://img.shields.io/badge/MLX-343B54?style=for-the-badge&logo=apple&logoColor=white) ![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Windows](./assets/windows-badge.svg)
+[Try DeDeBayer](https://dedebayer.pages.dev)　 [Open PR Dashboard](https://home.checo.cc/pr-dashboard/)
 
-**Off the clock**<br>
-![房东的猫](https://img.shields.io/badge/%E6%88%BF%E4%B8%9C%E7%9A%84%E7%8C%AB-D65A9A?style=for-the-badge&logo=musicbrainz&logoColor=white) ![Trains](https://img.shields.io/badge/TRAINS-D62E3C?style=for-the-badge&logo=deutschebahn&logoColor=white) ![Aviation](https://img.shields.io/badge/AVIATION-1689C7?style=for-the-badge&logo=airbus&logoColor=white)
+### Tools I use
 
-### 📊 GitHub activity
+<img alt="Python" src="./assets/tool-4.svg" align="middle" width="93"> <img alt="TypeScript" src="./assets/tool-5.svg" align="middle" width="115"> <img alt="Swift" src="./assets/tool-swift.svg" align="middle" width="80"> <img alt="Node.js" src="./assets/tool-nodedotjs.svg" align="middle" width="97"> <img alt="React" src="./assets/tool-react.svg" align="middle" width="86"> <img alt="Vue.js" src="./assets/tool-vuedotjs.svg" align="middle" width="87"> <img alt="Windows" src="./assets/tool-12.svg" align="middle" width="106"> <img alt="Proxmox VE" src="./assets/tool-proxmox.svg" align="middle" width="127"> <img alt="Cloudflare" src="./assets/tool-cloudflare.svg" align="middle" width="113"> <img alt="OpenWrt" src="./assets/tool-openwrt.svg" align="middle" width="105"> <img alt="Docker" src="./assets/tool-8.svg" align="middle" width="93"> <img alt="Kubernetes" src="./assets/tool-6.svg" align="middle" width="119"> <img alt="MLX" src="./assets/tool-7.svg" align="middle" width="78"> <img alt="AWS" src="./assets/tool-amazonwebservices.svg" align="middle" width="78"> <img alt="Prometheus" src="./assets/tool-prometheus.svg" align="middle" width="122"> <img alt="Grafana" src="./assets/tool-grafana.svg" align="middle" width="97">
 
-![Checo's GitHub stats, including rank](https://github-stats-extended.vercel.app/api?username=sergioperezcheco&show_icons=true&hide_title=true&card_width=495&bg_color=ffffff&text_color=374151&icon_color=589c83&ring_color=589c83&border_color=e3e9e6&border_radius=12&disable_animations=true)
+### GitHub activity
 
-![Checo's GitHub contribution streak](https://streak-stats.demolab.com?user=sergioperezcheco&background=FFFFFF&border=E3E9E6&stroke=E3E9E6&ring=589C83&fire=589C83&currStreakLabel=477E6B&sideLabels=374151&currStreakNum=25352F&sideNums=25352F&dates=6B7280&border_radius=12)
+<img align="top" width="418" alt="GitHub stats and rank" src="https://github-stats-extended.vercel.app/api?username=sergioperezcheco&show_icons=true&hide_title=true&card_width=495&bg_color=ffffff&text_color=193957&icon_color=1167c5&ring_color=1167c5&border_color=d6e4f1&border_radius=8&disable_animations=true&line_height=30"> <img align="top" width="418" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=sergioperezcheco&background=FFFFFF&border=d6e4f1&stroke=d6e4f1&ring=008a83&fire=008a83&currStreakLabel=006e69&sideLabels=193957&currStreakNum=123459&sideNums=123459&dates=455e76&border_radius=8&disable_animations=true">
 
----
-
-[🌐 Home](https://home.checo.cc) · [✍️ Blog](https://blog.checo.cc) · [📚 Docs](https://docs.checo.cc) · [💬 Telegram](https://t.me/iiiiiikun)
+<img src="./assets/terminus.svg" width="74" align="middle" alt="">　I like trains, planes and 房东的猫. I even [sent a PR for a concert recording](https://github.com/solar-42/fddm/pull/6).
